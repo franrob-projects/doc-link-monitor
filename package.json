@@ -1,0 +1,25 @@
+{
+  "name": "doc-link-monitor",
+  "version": "1.0.0",
+  "description": "Serverless documentation link health monitor — AWS CDK + Lambda + DynamoDB + EventBridge",
+  "scripts": {
+    "build":   "tsc",
+    "watch":   "tsc -w",
+    "cdk":     "cdk",
+    "deploy":  "cdk deploy",
+    "destroy": "cdk destroy",
+    "diff":    "cdk diff",
+    "synth":   "cdk synth"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.130.0",
+    "constructs":  "^10.3.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.133",
+    "@types/node":       "^20.11.0",
+    "aws-cdk":           "^2.130.0",
+    "esbuild":           "^0.20.0",
+    "typescript":        "^5.3.3"
+  }
+}
